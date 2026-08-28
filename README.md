@@ -1,44 +1,39 @@
 # Project Role Workflow
 
-A Codex skill for designing project structure and multi-session collaboration around confirmed requirements. It helps analyze an existing project or discover a greenfield project's needs, then define roles, ownership, handoffs, validation gates, and documentation boundaries.
+[![简体中文](https://img.shields.io/badge/语言-简体中文-2563EB?style=flat-square)](README.md)
+[![English](https://img.shields.io/badge/Language-English-6B7280?style=flat-square)](README.en.md)
 
-中文版说明见下方。
+一个用于 Codex 的项目角色协作 Skill。它会围绕**已确认的需求**设计项目结构与多会话协作方式：分析已有项目，或探索空项目的需求；随后明确角色、所有权、交接、验证关卡和文档边界。
 
-## What it does
+## 能做什么
 
-- distinguishes existing projects from greenfield projects before proposing roles or files;
-- uses two confirmation gates: confirm the project brief before architecture, then confirm the architecture and role plan before writing project artifacts;
-- keeps architecture decisions evidence-based, with optional research notes and throwaway prototypes for unresolved high-impact choices;
-- defines role ownership, dependency edges, safe parallel work, handoffs, and independent validation;
-- produces navigable agent documentation without granting deployment, credential, Git, or other external mutation permissions.
+- 在提出角色或创建文件之前，先区分当前目录是已有项目还是空项目；
+- 使用两道确认门：先确认项目简报，才设计架构；再确认架构和角色方案，才创建项目产物；
+- 对重大不确定性采用基于证据的架构决策，必要时通过研究笔记或一次性原型验证；
+- 定义角色所有权、依赖关系、安全并行范围、交接与独立验证；
+- 生成易于 Agent 导航的协作文档，但不会因此获得部署、凭据、Git 或其他外部写操作的权限。
 
-## Install for Codex
+## 安装到 Codex
 
-Clone this repository into your Codex skills directory, preserving the complete folder structure:
+将本仓库克隆到 Codex Skills 目录，并保留完整目录结构：
 
 ```powershell
 git clone https://github.com/ALLEN-yzz/project-role-workflow.git "$env:USERPROFILE\.codex\skills\project-role-workflow"
 ```
 
-Restart Codex or start a new task after installation. Invoke it explicitly with `$project-role-workflow`, or allow normal skill discovery to select it when applicable.
+重启 Codex 或新开一个任务后即可使用。可显式调用 `$project-role-workflow`，也可由正常的 Skill 自动发现机制在合适的任务中选用。
 
-Do not copy only `SKILL.md`; `references/`, `assets/`, and `agents/openai.yaml` are part of the skill.
+不要只复制 `SKILL.md`；`references/`、`assets/` 和 `agents/openai.yaml` 都是 Skill 的组成部分。
 
-## Repository layout
+## 仓库结构
 
 ```text
-SKILL.md                       Entry-point workflow
-agents/openai.yaml             Codex display and invocation metadata
-references/                    Conditional guidance for discovery, roles, and documents
-assets/                        Reusable AGENTS.md section template
+SKILL.md                       主流程
+agents/openai.yaml             Codex 展示与调用元数据
+references/                    按需读取的需求、角色和文档指引
+assets/                        可复用的 AGENTS.md 模板片段
 ```
 
-## 中文说明
-
-这是一个用于 Codex 的项目角色协作 Skill。它会先判断当前目录是已有项目还是空项目；在确认需求后设计架构、目录和可伸缩的角色协作流程；最后才根据用户批准的范围生成协作文档或脚手架。
-
-它强调：需求确认、单一所有权、可执行交接、实施自测与独立验收分离，以及真实环境操作的明确授权边界。
-
-## License
+## 许可证
 
 [MIT](LICENSE)
