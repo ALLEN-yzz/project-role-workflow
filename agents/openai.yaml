@@ -1,0 +1,6 @@
+interface:
+  display_name: "动态项目角色协作"
+  short_description: "为空项目梳理需求与目录，或为现有项目设计角色协作流程"
+  default_prompt: "使用 $project-role-workflow 判断当前目录是现有项目还是空项目。现有项目先分析后建议角色；空项目先与我确认需求，再设计完整目录结构和角色方案。等我确认后再创建相应文档或脚手架。"
+policy:
+  allow_implicit_invocation: true
